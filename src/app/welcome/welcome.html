@@ -1,0 +1,15 @@
+<div class="welcome-container">
+  <img src="/assets/principalBackgroundFin.png" alt="Fondo" class="background-image">
+
+  <img [src]="currentSkin" alt="Skin actual" class="overlay-image">
+  <button class="custom-button "  (click)="goToIntroScene()">Inicia tu aventura</button>
+  <button class="custom-button-docente" (click)="goToTeacher()">Soy docente</button>
+
+  <button class="carousel-button" (click)="nextSkin()">
+    <img src="/assets/flecha.png" alt="Botón siguiente">
+  </button>
+  <button class="carousel-button-left" (click)="prevSkin()">
+    <img src="/assets/flecha.png" alt="Botón anterior">
+  </button>
+
+</div>

@@ -1,0 +1,188 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background-color: #000;
+  color-scheme: dark;
+  overflow: hidden;
+}
+
+.welcome-container {
+  position: fixed;
+  inset: 0;
+  background-color: #000;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+  background-color: #000;
+  display: block;
+}
+
+.overlay-image {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(150px, 25vw, 500px);
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease, opacity 0.4s ease-in-out;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .overlay-image {
+    width: 30vw;
+  }
+}
+.custom-button {
+  position: absolute;
+  bottom: 0vh;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+
+  background-color: #D62B37;
+  color: black;
+  font-family: "Tempus Sans ITC", "Comic Sans MS", cursive;
+  font-size: clamp(1rem, 2vw, 2rem);
+  font-weight: bold;
+
+  padding: clamp(0.8em, 1.5vw, 1.5em) clamp(1.8em, 3vw, 3em);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(209, 84, 93, 0.5);
+}
+
+
+
+.custom-button:hover {
+  background-color: #ff1744;
+  color: white;
+  transform: translateX(-50%) scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 23, 68, 0.6);
+}
+
+
+.custom-button:active {
+  transform: translateX(-50%) scale(0.95);
+}
+
+.custom-button-docente {
+  position: absolute;
+  bottom: 5vh;
+  left: 85%;
+  transform: translateX(-50%);
+  z-index: 3;
+
+  background-color: #FFFFFF;
+  color: black;
+  font-family: "Tempus Sans ITC", "Comic Sans MS", cursive;
+  font-size: clamp(1rem, 1.8vw, 1.6rem);
+
+  padding: clamp(0.8em, 1vw, 1em) clamp(0.7em, 1vw, 0.7em);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(209, 84, 93, 0.5);
+}
+
+.custom-button-docente:hover {
+  background-color: #ff1744;
+  color: white;
+  transform: translateX(-50%) scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 23, 68, 0.6);
+}
+
+.custom-button-docente:active {
+  transform: translateX(-50%) scale(0.95);
+}
+.carousel-button {
+  position: absolute;
+  bottom: 38.84%;
+  left: 71.9%;
+  transform: translateX(-50%);
+  z-index: 3;
+
+  width: 20vw;
+  height: 14.3vh;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+
+.carousel-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.carousel-button:hover {
+  transform: translateX(-50%) scale(1.1);
+}
+
+.carousel-button:active {
+  transform: translateX(-50%) scale(0.95);
+}
+.carousel-button-left {
+  position: absolute;
+  bottom: 38.84%;
+  left: 26.6%;
+  transform: translateX(-50%);
+  z-index: 3;
+
+  width: 20vw;
+  height: 14.3vh;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.carousel-button-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: rotate(180deg);
+}
+
+.carousel-button-left:hover {
+  transform: translateX(-50%) scale(1.1);
+}
+
+.carousel-button-left:active {
+  transform: translateX(-50%) scale(0.95);
+}

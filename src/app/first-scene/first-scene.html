@@ -1,0 +1,15 @@
+<div class="first-scene-container">
+  <img src="/assets/paisaje2.jpg" class="background-image" />
+  <img src="/assets/Capa 16.png"  class="clara-image" />
+  <img src="/assets/Capa 21.png" class="chip-image" />
+
+  <div class="dialogue-bubble" #dialogueBubble>
+    <p class="dialogue-text" #dialogueText>...</p>
+    <button class="next-button" #nextButton (click)="nextDialogue()">🦋 Siguiente</button>
+  </div>
+
+
+  <button class="magic-button" #magicButton (click)="onMagicFound()">
+    <img src="/assets/cable.PNG" alt="Router mágico" />
+  </button>
+</div>
